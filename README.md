@@ -153,7 +153,6 @@ Reference String：
 Frame = 3
 
 | 演算法 | Page Hit | 預期 Page Fault | 自動測試結果 |
-|---|---:|---:|---:|
 | FIFO | 3 | 10 | 10 |
 | LRU | 4 | 9 | 9 |
 | Clock | 4 | 9 | 9 |
@@ -165,7 +164,6 @@ Reference String：
 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5
 
 | 演算法 | Frame | Page Hit | 預期 Page Fault | 自動測試結果 |
-|---|---:|---:|---:|---:|
 | FIFO | 3 | 3 | 9 | 9 |
 | FIFO | 4 | 2 | 10 | 10 |
 | LRU | 3 | 2 | 10 | 10 |
