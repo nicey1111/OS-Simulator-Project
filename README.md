@@ -1,7 +1,7 @@
 # OS CITY｜未來城市作業系統模擬器
 
 - GitHub Pages：https://nicey1111.github.io/OS-CITY/
-- GitHub Repository：https://github.com/nicey1111/OS-CITY
+- GitHub Repository：https://github.com/nicey1111/OS-Simulator-Project
 
 ## 一、功能介紹
 
@@ -77,7 +77,7 @@ Time Quantum = 2
 
 **測試結果**
 
-| 演算法 | 預期平均等待時間 | 自動測試結果 | 平均 Turnaround Time |
+| 演算法 | 平均等待時間 | 測試結果 | 平均 Turnaround Time |
 |---|---:|---:|---:|
 | FCFS | 4.00 | 4.00 | 6.75 |
 | SJF | 3.25 | 3.25 | 6.00 |
@@ -116,7 +116,7 @@ Time Quantum = 2
 
 **測試結果**
 
-| 演算法 | 預期平均等待時間 | 自動測試結果 | 平均 Turnaround Time |
+| 演算法 | 平均等待時間 | 測試結果 | 平均 Turnaround Time |
 |---|---:|---:|---:|
 | FCFS | 1.33 | 1.33 | 3.67 |
 | SJF | 0.33 | 0.33 | 2.67 |
@@ -141,7 +141,7 @@ Time Quantum = 2
 | T1 STORE | 1 | 1 | 1 |
 | T2 STORE | 1 | 1 | 1 |
 
-預期結果：Counter = 1。
+預期結果跟測試結果一致:Counter = 1。
 
 #### 測試二：Mutex 模式
 
@@ -159,7 +159,7 @@ Time Quantum = 2
 
 **測試結果**
 
-| 測試模式 | 預期 Counter | 自動測試結果 |
+| 測試模式 | Counter | 測試結果 |
 |---|---:|---:|
 | 無鎖交錯執行 | 1 | 1 |
 | Mutex | 2 | 2 |
@@ -178,7 +178,7 @@ Reference String：
 
 Frame = 3
 
-| 演算法 | Page Hit | 預期 Page Fault | 自動測試結果 |
+| 演算法 | Page Hit | Page Fault | 測試結果 |
 |---|---:|---:|---:|
 | FIFO | 3 | 10 | 10 |
 | LRU | 4 | 9 | 9 |
@@ -190,7 +190,7 @@ Reference String：
 
 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5
 
-| 演算法 | Frame | Page Hit | 預期 Page Fault | 自動測試結果 |
+| 演算法 | Frame | Page Hit | 預期 Page Fault | 測試結果 |
 |---|---:|---:|---:|---:|
 | FIFO | 3 | 3 | 9 | 9 |
 | FIFO | 4 | 2 | 10 | 10 |
@@ -200,16 +200,7 @@ Reference String：
 
 第一組測試中，LRU 與 Clock 的 Page Fault 次數較少。第二組測試中，FIFO 增加 Frame 數量後，Page Fault 反而增加，呈現 Belady's Anomaly 現象。
 
-### 自動測試統計
-
-| 測試項目 | 通過數量 |
-|---|---:|
-| 核心演算法測試 | 20/20 |
-| 介面程式邏輯測試 | 11/11 |
-| 成就系統測試 | 6/6 |
-| 合計 | 37/37 |
-
-詳細自動測試紀錄請參考 TEST-RESULTS.txt。
+詳細測試紀錄請參考 TEST-RESULTS.txt。
 
 ## 三、創意設計
 
