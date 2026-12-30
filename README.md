@@ -125,6 +125,7 @@ Time Quantum = 2
 **結果分析：**
 
 兩組測試中，SJF 的平均等待時間皆最短。第二組測試也可以驗證 CPU 在沒有程序可執行時，是否正確呈現 IDLE 狀態。
+預期結果跟測試結果一致
 
 ### Task 2：Process Synchronization
 
@@ -166,7 +167,7 @@ Time Quantum = 2
 
 **結果分析：**
 
-無鎖模式可能因兩個 Thread 同時讀取相同數值而發生 Lost Update。使用 Mutex 後，可以避免兩個 Thread 同時進入 Critical Section，使 Counter 得到正確結果。
+無鎖模式可能因兩個 Thread 同時讀取相同數值而發生 Lost Update。使用 Mutex 後，可以避免兩個 Thread 同時進入 Critical Section，使 Counter 得到正確結果，預期結果跟測試結果一致。
 
 ### Task 3：Page Replacement
 
@@ -183,7 +184,7 @@ Frame = 3
 | FIFO | 3 | 10 | 10 |
 | LRU | 4 | 9 | 9 |
 | Clock | 4 | 9 | 9 |
-
+預期結果跟測試結果一致
 #### 測試二
 
 Reference String：
@@ -198,7 +199,7 @@ Reference String：
 
 **結果分析：**
 
-第一組測試中，LRU 與 Clock 的 Page Fault 次數較少。第二組測試中，FIFO 增加 Frame 數量後，Page Fault 反而增加，呈現 Belady's Anomaly 現象。
+第一組測試中，LRU 與 Clock 的 Page Fault 次數較少。第二組測試中，FIFO 增加 Frame 數量後，Page Fault 反而增加，呈現 Belady's Anomaly 現象，預期結果跟測試結果一致。
 
 詳細測試紀錄請參考 TEST-RESULTS.txt。
 
