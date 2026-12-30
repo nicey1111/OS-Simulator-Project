@@ -1,6 +1,6 @@
 # OS CITY｜未來城市作業系統模擬器
 
-- GitHub Pages：https://nicey1111.github.io/OS-CITY/
+- GitHub Pages：https://nicey1111.github.io/OS-Simulator-Project/
 - GitHub Repository：https://github.com/nicey1111/OS-Simulator-Project
 
 ## 一、功能介紹
